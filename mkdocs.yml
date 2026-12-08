@@ -1,4 +1,5 @@
 site_name: 技术传播百态说
+site_url: https://www.tcblabber.cn/resources/electric-machinery-fundamentals
 theme:
   name: material
   language: zh
@@ -40,7 +41,7 @@ extra_javascript:
   - https://cdn.bootcdn.net/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js
 
 extra:
-  homepage: https://www.tcblabber.cn/
+  # homepage: https://www.tcblabber.cn/
   doc_title: "轻松入门电机学"
   social:
     - icon: fontawesome/brands/github
